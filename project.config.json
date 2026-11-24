@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/waldenstrom-workbench",
+  "title": "小华宝 WaldPal · 华氏巨球蛋白血症工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/waldenstrom-workbench",
+  "description": "面向华氏巨球蛋白血症（Waldenström Macroglobulinemia / LPL · 小华宝 WaldPal · NCCN #31 / 罕见病 #85）患者与照护者的本机优先工作台：MYD88 L265P/CXCR4 基因分型与 IPSSWM 原话、IgM/M蛋白/血红蛋白/血小板/β2-微球蛋白/血浆黏滞度/神经视力困扰 4 组 8 项指标与一图秀、BTKi/BR/血浆置换治疗历程与高黏滞预警专护",
+  "slug": "waldenstrom-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "华氏巨球蛋白血症（WM/LPL）患者本人与授权家属照护者；覆盖无症状观察等待、BTK 抑制剂长期维持、免疫化疗与血浆置换全程",
+  "scenario": "患者整理血清 IgM 与 M 蛋白、血红蛋白/血小板、β2-微球蛋白、血浆黏滞度、手足麻木与视力出血症状自评、泽布替尼/BR/血浆置换治疗节点，检索临床试验并准备复诊问题",
+  "coreFlow": [
+    "选择本地资料目录并登记 IgM/M 蛋白、血常规、β2-微球蛋白、黏滞度与 MYD88/CXCR4 报告",
+    "核对指标与医生确认分型（IPSSWM 原话），形成多指标归一化一图秀",
+    "录入并回顾观察等待、泽布替尼/BTKi、BR 免疫化疗与血浆置换等治疗事件",
+    "检索华氏巨球蛋白血症临床试验（三要素+评分方块，排除健康人群/预防性疫苗）",
+    "准备复诊问题清单并严格隔离私密感受记录"
+  ],
+  "completion": "完整 9 大一级菜单与 26 条叶子路由、CSS 类覆盖率门禁与前端语法门禁通过、视觉截图对齐小粉宝/小槿宝基线、三套浏览器探针通过并装入 DSH Desktop"
+}
