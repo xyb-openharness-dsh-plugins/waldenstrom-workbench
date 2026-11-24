@@ -1,0 +1,52 @@
+{
+  "disease": "华氏巨球蛋白血症（Waldenström Macroglobulinemia / Lymphoplasmacytic Lymphoma）",
+  "slug": "waldenstrom",
+  "snapshotDate": "2026-11-24",
+  "retrievedAt": "2026-11-24T14:20:47.834Z",
+  "source": "ClinicalTrials.gov API v2",
+  "recordCount": 569,
+  "dbCount": 569,
+  "sourceStatusRows": 2,
+  "rawTotal": 1098,
+  "dedupedCount": 571,
+  "excludedCount": 2,
+  "excludedReasons": {
+    "healthy_volunteers_title": 2
+  },
+  "stats": {
+    "recruitingCount": 63,
+    "chinaCount": 27,
+    "recruitingChinaCount": 8,
+    "byStatus": {
+      "RECRUITING": 49,
+      "NOT_YET_RECRUITING": 14,
+      "ENROLLING_BY_INVITATION": 1,
+      "ACTIVE_NOT_RECRUITING": 37,
+      "COMPLETED": 333,
+      "TERMINATED": 80,
+      "UNKNOWN": 25,
+      "APPROVED_FOR_MARKETING": 1,
+      "NO_LONGER_AVAILABLE": 2,
+      "WITHDRAWN": 27
+    },
+    "byType": {
+      "INTERVENTIONAL": 521,
+      "OBSERVATIONAL": 45,
+      "EXPANDED_ACCESS": 3
+    }
+  },
+  "files": {
+    "trials.jsonl": {
+      "sha256": "07c9d359ab28f8ff3f4006901974197af41cfba6acc7d44674e9a66821c8eaa7",
+      "bytes": 2609897
+    },
+    "trials.sqlite": {
+      "sha256": "c1e7330b987fc841d2b4b7a767b5696107c5ad4b49bcd8f77ccae48331140174",
+      "bytes": 1019904
+    },
+    "SUMMARY.md": {
+      "sha256": "2765172d2c2d251cf7ab0c72639a09f7e52aab73f32abe5ab6e6615819504755",
+      "bytes": 2255
+    }
+  }
+}
